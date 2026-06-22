@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Psí Matcha</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="color-segment green"></div>
+    <div class="color-segment beige"></div>
+    <div class="color-segment brown"></div>
+    <div class="color-segment pink"></div>
+  </header>
+
+  <main class="page-container">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Psí Matcha</h1>
+        <p>Objev menu matcha nápojů se psí tématikou a roztomilými dobrotami pro psy i jejich páníčky.</p>
+        <div class="hero-actions">
+          <button id="toggleMenu">Zobrazit menu</button>
+          <button id="branchButton" class="secondary">Pobočka</button>
+          <button id="aboutButton" class="secondary">Kdo jsme</button>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="dog-card">
+          <img src="dog.jpg" alt="Černobílý pes" class="hero-dog" />
+          <div class="matcha-glass">
+            <svg viewBox="0 0 140 160" aria-hidden="true">
+              <path d="M44 28 C42 16, 58 8, 72 8 C86 8, 102 16, 100 28 L100 110 C100 122, 88 132, 72 132 C56 132, 44 122, 44 110 Z" fill="#b7d292" stroke="#4a6b34" stroke-width="5" />
+              <path d="M44 28 C58 18, 86 18, 100 28" fill="#8ea86f" />
+              <path d="M52 44 C60 30, 84 30, 92 44" fill="#d9f0b8" opacity="0.85" />
+              <ellipse cx="72" cy="80" rx="22" ry="12" fill="#cbd7a5" />
+              <path d="M60 72 C70 64, 82 64, 92 72" stroke="#fff" stroke-width="4" fill="none" />
+              <path d="M74 18 L82 2" stroke="#4a6b34" stroke-width="6" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infoPanel" class="info-panel hidden">
+      <div id="branchContent" class="info-block hidden">
+        <h3>Naše pobočka</h3>
+        <p>Navštivte nás v centru, kde pro vás připravíme psí matchu a dobré nápoje v klidném prostředí.</p>
+        <button id="openingHoursButton" class="tertiary">Otevírací doba</button>
+        <div id="hoursPanel" class="hours-panel hidden">
+          <p>Pondělí – Pátek: 9:00–19:00</p>
+          <p>Sobota: 10:00–17:00</p>
+          <p>Neděle: 10:00–15:00</p>
+        </div>
+      </div>
+      <div id="aboutContent" class="info-block hidden">
+        <h3>Kdo jsme</h3>
+        <p>Jsme malá psí kavárna, která kombinuje lásku k čaji matcha a ctižádost postarat se o každého čtyřnohého kamaráda.</p>
+        <p>Naše filozofie je jednoduchá: skvělá chuť, kvalitní suroviny a radost z návštěvy s pejským parťákem.</p>
+      </div>
+    </section>
+
+    <section id="matchaMenu" class="menu hidden">
+      <h2>Menu Psí Matcha</h2>
+      <div class="menu-tabs">
+        <button id="humanMenuButton" class="tab active">Menu pro lidi</button>
+        <button id="dogMenuButton" class="tab">Menu pro psí parťáky</button>
+      </div>
+
+      <div id="humanMenu" class="menu-section">
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink1.jpg" alt="Matcha Kostička" />
+          </div>
+          <div>
+            <span class="item-name">Matcha Kostička</span>
+            <span class="item-desc">Zelená matcha s medovou pěnou a jemným nádechem citrusů.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink2.jpg" alt="Přírodní Matcha Latte" />
+          </div>
+          <div>
+            <span class="item-name">Přírodní Matcha Latte</span>
+            <span class="item-desc">Krémové latte z matchy a jemného mléka pro klidné sametové doušky.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink3.jpg" alt="Čtyřbarevná Matcha" />
+          </div>
+          <div>
+            <span class="item-name">Čtyřbarevná Matcha</span>
+            <span class="item-desc">Barevný nápoj s matchou, růžovým ovocem a vanilkovou pěnou.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink4.jpg" alt="Zelený Psí Šálek" />
+          </div>
+          <div>
+            <span class="item-name">Zelený Šálek</span>
+            <span class="item-desc">Horký matcha čaj pro milovníky tradiční chuti a relaxace.</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="dogMenu" class="menu-section hidden">
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink1.jpg" alt="Matcha Pupík" />
+          </div>
+          <div>
+            <span class="item-name">Matcha Pupík</span>
+            <span class="item-desc">Psi přátelský nápoj s bezkofeinovou zelenou směsí a medovou vůní.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink2.jpg" alt="Psí Latte" />
+          </div>
+          <div>
+            <span class="item-name">Psí Latte</span>
+            <span class="item-desc">Krémový nápoj z bezlaktózového mléka a psímu žaludku přátelské matchy.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink3.jpg" alt="Pamlskový Potěšek" />
+          </div>
+          <div>
+            <span class="item-name">Pamlskový Potěšek</span>
+            <span class="item-desc">Sladký psí dezert s banánem, kokosem a špetkou zelené energie.</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">
+            <img src="drink4.jpg" alt="Čaj pro pejska" />
+          </div>
+          <div>
+            <span class="item-name">Čaj pro pejska</span>
+            <span class="item-desc">Teplý bylinný nápoj bez kofeinu, který psí tlapky zahřeje.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
