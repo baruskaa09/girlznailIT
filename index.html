@@ -18,12 +18,8 @@
     <section class="hero">
       <div class="hero-copy">
         <h1>Psí Matcha</h1>
-        <p>Objev menu matcha nápojů se psí tématikou a roztomilými dobrotami pro psy i jejich páníčky.</p>
-        <div class="hero-actions">
-          <button id="toggleMenu">Zobrazit menu</button>
-          <button id="branchButton" class="secondary">Pobočka</button>
-          <button id="aboutButton" class="secondary">Kdo jsme</button>
-        </div>
+        <p class="tagline">Kavárna se psí láskou</p>
+        <p>Objev menu matcha nápojů se psí tématikou a roztomilými dobrotami pro psy i jejich páníčky. U nás se setkáváte se vášní ke kvalitnímu čaji, láskou k psům a gemütní atmosférou.</p>
       </div>
 
       <div class="hero-art">
@@ -42,26 +38,16 @@
         </div>
       </div>
     </section>
+ 
+    <nav class="main-navigation">
+      <button class="nav-tab active" data-tab="menu">Menu</button>
+      <button class="nav-tab" data-tab="branch">Pobočka</button>
+      <button class="nav-tab" data-tab="about">Kdo jsme</button>
+      <button class="nav-tab" data-tab="reviews">Recenze</button>
+      <button class="nav-tab" data-tab="booking">Rezervace</button>
+    </nav>
 
-    <section id="infoPanel" class="info-panel hidden">
-      <div id="branchContent" class="info-block hidden">
-        <h3>Naše pobočka</h3>
-        <p>Navštivte nás v centru, kde pro vás připravíme psí matchu a dobré nápoje v klidném prostředí.</p>
-        <button id="openingHoursButton" class="tertiary">Otevírací doba</button>
-        <div id="hoursPanel" class="hours-panel hidden">
-          <p>Pondělí – Pátek: 9:00–19:00</p>
-          <p>Sobota: 10:00–17:00</p>
-          <p>Neděle: 10:00–15:00</p>
-        </div>
-      </div>
-      <div id="aboutContent" class="info-block hidden">
-        <h3>Kdo jsme</h3>
-        <p>Jsme malá psí kavárna, která kombinuje lásku k čaji matcha a ctižádost postarat se o každého čtyřnohého kamaráda.</p>
-        <p>Naše filozofie je jednoduchá: skvělá chuť, kvalitní suroviny a radost z návštěvy s pejským parťákem.</p>
-      </div>
-    </section>
-
-    <section id="matchaMenu" class="menu hidden">
+    <section id="menu" class="tab-content active">
       <h2>Menu Psí Matcha</h2>
       <div class="menu-tabs">
         <button id="humanMenuButton" class="tab active">Menu pro lidi</button>
@@ -102,7 +88,7 @@
           </div>
           <div>
             <span class="item-name">Zelený Šálek</span>
-            <span class="item-desc">Horký matcha čaj pro milovníky tradiční chuti a relaxace.</span>
+            <span class="item-desc">Horký matcha čaj pro milovníky tradiční chuti.</span>
           </div>
         </div>
       </div>
@@ -110,41 +96,123 @@
       <div id="dogMenu" class="menu-section hidden">
         <div class="menu-item">
           <div class="menu-icon">
-            <img src="drink1.jpg" alt="Matcha Pupík" />
+            <img src="dog-treat1.jpg" alt="Psí Pamlsky" />
           </div>
           <div>
-            <span class="item-name">Matcha Pupík</span>
-            <span class="item-desc">Psi přátelský nápoj s bezkofeinovou zelenou směsí a medovou vůní.</span>
+            <span class="item-name">Psí Pamlsky</span>
+            <span class="item-desc">Zdravé pamlsky ze zeleniny a ovoce bez přísad.</span>
           </div>
         </div>
         <div class="menu-item">
           <div class="menu-icon">
-            <img src="drink2.jpg" alt="Psí Latte" />
+            <img src="dog-treat2.jpg" alt="Masíné Kostky" />
           </div>
           <div>
-            <span class="item-name">Psí Latte</span>
-            <span class="item-desc">Krémový nápoj z bezlaktózového mléka a psímu žaludku přátelské matchy.</span>
+            <span class="item-name">Masité Kostky</span>
+            <span class="item-desc">Voňavé masové kuličky se zeleninou, ideální na tréninky.</span>
           </div>
         </div>
         <div class="menu-item">
           <div class="menu-icon">
-            <img src="drink3.jpg" alt="Pamlskový Potěšek" />
+            <img src="dog-treat3.jpg" alt="Obřífé Kosti" />
           </div>
           <div>
-            <span class="item-name">Pamlskový Potěšek</span>
-            <span class="item-desc">Sladký psí dezert s banánem, kokosem a špetkou zelené energie.</span>
+            <span class="item-name">Obrovské Kosti</span>
+            <span class="item-desc">Hovězí kosti, skvost pro čistění zubů.</span>
           </div>
         </div>
         <div class="menu-item">
           <div class="menu-icon">
-            <img src="drink4.jpg" alt="Čaj pro pejska" />
+            <img src="dog-treat4.jpg" alt="Zdravý Talířek" />
           </div>
           <div>
-            <span class="item-name">Čaj pro pejska</span>
-            <span class="item-desc">Teplý bylinný nápoj bez kofeinu, který psí tlapky zahřeje.</span>
+            <span class="item-name">Zdravý Talířek</span>
+            <span class="item-desc">Talíř plný dobrot, s libovým masem a doplňkami.</span>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="branch" class="tab-content">
+      <h2>Naše pobočka</h2>
+      <p>Navštivte nás v centru, kde pro vás připravíme psí matchu a dobré nápoje v klidném prostředí.</p>
+      <button id="openingHoursButton" class="secondary">Otevírací doba</button>
+      <div id="hoursPanel" class="hours-panel hidden">
+        <p>Pondělí – Pátek: 9:00–19:00</p>
+        <p>Sobota: 10:00–17:00</p>
+        <p>Neděle: 10:00–15:00</p>
+      </div>
+    </section>
+
+    <section id="about" class="tab-content">
+      <h2>Kdo jsme</h2>
+      <p>Jsme malá psí kavárna, která kombinuje lásku k čaji matcha a ctižádost postarat se o každého čtyřnohého kamaráda.</p>
+      <p>Naše filozofie je jednoduchá: skvělá chuť, kvalitní suroviny a radost z návštěvy s pejským parťákem.</p>
+    </section>
+
+    <section id="reviews" class="tab-content reviews-section">
+      <h2>Recenze od nąšich čéstých zákazníků</h2>
+      <div class="reviews-container">
+        <div class="review-card">
+          <div class="review-header">
+            <h4>Jana Šimáčková</h4>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>"S naším Maxíkem se nám moc líbilo! Nikdy jsem u personálu neviděl tolik radosti z  pejsků. Personál je super okouzlující a Matcha Pupík má od nás 10 bodů!"</p>
+        </div>
+        <div class="review-card">
+          <div class="review-header">
+            <h4>Tomáš Pérez</h4>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>"Nejlepší zkušenost s kavárnou, kde se o pejsky starali stejně jako o nás. Má to své kouzlo a atmosféra je relaxační."</p>
+        </div>
+        <div class="review-card">
+          <div class="review-header">
+            <h4>Michaela Vovřesková</h4>
+            <div class="stars">★★★★☆</div>
+          </div>
+          <p>"Skvělé napoje a pejsek dostal nejlepší pamlsek!. Jen jsme čekali trochu déle.
+      </div>
+    </section>
+
+    <section id="booking" class="tab-content booking-section">
+      <h2>Rezervace</h2>
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="nameInput">Jméno</label>
+          <input type="text" id="nameInput" placeholder="Váše jméno" value="Marie Svobodová" />
+        </div>
+        <div class="form-group">
+          <label for="emailInput">Email</label>
+          <input type="email" id="emailInput" placeholder="váš-email@email.com" value="marie.svobodova@email.cz" />
+        </div>
+        <div class="form-group">
+          <label for="phoneInput">Telefon</label>
+          <input type="tel" id="phoneInput" placeholder="+420 XXX XXX XXX" value="+420 732 456 789" />
+        </div>
+        <div class="form-group">
+          <label for="dateInput">Datum</label>
+          <input type="date" id="dateInput" />
+        </div>
+        <div class="form-group">
+          <label for="timeInput">Doba</label>
+          <input type="time" id="timeInput" value="14:30" />
+        </div>
+        <div class="form-group">
+          <label for="guestsInput">Počet osób (+ psí parťáci)</label>
+          <input type="number" id="guestsInput" min="1" value="2" />
+        </div>
+        <div class="form-group">
+          <label for="dogsInput">Počet pejsků</label>
+          <input type="number" id="dogsInput" min="0" value="1" />
+        </div>
+        <div class="form-group">
+          <label for="notesInput">Poznámka</label>
+          <textarea id="notesInput" placeholder="Např. Stárka je velmi rozčilénka..." rows="3">Náš pejsek Max rád hraje s ostatními psími!</textarea>
+        </div>
+        <button type="submit" class="submit-btn">Rezervovat</button>
+      </form>
     </section>
   </main>
 

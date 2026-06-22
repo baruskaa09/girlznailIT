@@ -1,37 +1,30 @@
-const toggleButton = document.getElementById('toggleMenu');
-const branchButton = document.getElementById('branchButton');
-const aboutButton = document.getElementById('aboutButton');
-const openingHoursButton = document.getElementById('openingHoursButton');
+// Main navigation tabs
+const navTabs = document.querySelectorAll('.nav-tab');
+const tabContents = document.querySelectorAll('.tab-content');
+
+navTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    // Remove active from all tabs and contents
+    navTabs.forEach(t => t.classList.remove('active'));
+    tabContents.forEach(content => content.classList.remove('active'));
+    
+    // Add active to clicked tab
+    tab.classList.add('active');
+    
+    // Show corresponding content
+    const tabName = tab.getAttribute('data-tab');
+    const content = document.getElementById(tabName);
+    if (content) {
+      content.classList.add('active');
+    }
+  });
+});
+
+// Menu sub-tabs (human/dog)
 const humanMenuButton = document.getElementById('humanMenuButton');
 const dogMenuButton = document.getElementById('dogMenuButton');
-const matchaMenu = document.getElementById('matchaMenu');
 const humanMenu = document.getElementById('humanMenu');
 const dogMenu = document.getElementById('dogMenu');
-const infoPanel = document.getElementById('infoPanel');
-const branchContent = document.getElementById('branchContent');
-const aboutContent = document.getElementById('aboutContent');
-const hoursPanel = document.getElementById('hoursPanel');
-
-toggleButton.addEventListener('click', () => {
-  matchaMenu.classList.toggle('hidden');
-  toggleButton.textContent = matchaMenu.classList.contains('hidden') ? 'Zobrazit menu' : 'Skrýt menu';
-});
-
-branchButton.addEventListener('click', () => {
-  infoPanel.classList.remove('hidden');
-  branchContent.classList.remove('hidden');
-  aboutContent.classList.add('hidden');
-});
-
-aboutButton.addEventListener('click', () => {
-  infoPanel.classList.remove('hidden');
-  aboutContent.classList.remove('hidden');
-  branchContent.classList.add('hidden');
-});
-
-openingHoursButton.addEventListener('click', () => {
-  hoursPanel.classList.toggle('hidden');
-});
 
 humanMenuButton.addEventListener('click', () => {
   humanMenu.classList.remove('hidden');
@@ -45,4 +38,26 @@ dogMenuButton.addEventListener('click', () => {
   humanMenu.classList.add('hidden');
   dogMenuButton.classList.add('active');
   humanMenuButton.classList.remove('active');
+});
+
+// Opening hours toggle
+const openingHoursButton = document.getElementById('openingHoursButton');
+const hoursPanel = document.getElementById('hoursPanel');
+
+if (openingHoursButton) {
+  openingHoursButton.addEventListener('click', () => {
+    hoursPanel.classList.toggle('hidden');
+  });
+}
+
+// Booking form
+const bookingForm = document.getElementById('bookingForm');
+
+bookingForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('nameInput').value;
+  const email = document.getElementById('emailInput').value;
+  const date = document.getElementById('dateInput').value;
+  const time = document.getElementById('timeInput').value;
+  alert(`Děkujeme, ${name}! Vaše rezervace na ${date} v ${time} byla přijata. Potvrzení pošleme na ${email}.`);
 });

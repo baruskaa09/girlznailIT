@@ -56,6 +56,14 @@ body {
   text-transform: uppercase;
 }
 
+.hero .tagline {
+  font-size: 1.2rem;
+  color: #8cbf63;
+  font-weight: 600;
+  margin-bottom: 16px;
+  font-style: italic;
+}
+
 .hero p {
   margin-bottom: 24px;
   font-size: 1.05rem;
@@ -284,6 +292,176 @@ button:hover {
 
 .tab:hover {
   background: #f0f2e6;
+}
+
+.reviews-section {
+  margin-top: 30px;
+  text-align: center;
+  padding: 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(233, 240, 217, 0.6), rgba(245, 209, 200, 0.3));
+  border: 1px solid rgba(148, 122, 94, 0.12);
+}
+
+.reviews-section h2 {
+  margin-bottom: 22px;
+  font-size: 1.7rem;
+}
+
+.reviews-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(109, 76, 48, 0.1);
+  box-shadow: 0 6px 16px rgba(120, 90, 70, 0.08);
+  text-align: left;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.review-header h4 {
+  font-size: 1rem;
+  color: #2e2a23;
+}
+
+.stars {
+  color: #f4a460;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+}
+
+.review-card p {
+  color: #50463f;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.booking-section {
+  margin-top: 30px;
+  padding: 24px;
+  border-radius: 22px;
+  background: #fbf9f4;
+  border: 1px solid rgba(109, 76, 48, 0.15);
+}
+
+.booking-section h2 {
+  margin-bottom: 22px;
+  font-size: 1.7rem;
+}
+
+.booking-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group:has(textarea) {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #2e2a23;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1px solid rgba(109, 76, 48, 0.18);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: #fff;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #6fae58;
+  box-shadow: 0 0 0 3px rgba(111, 174, 88, 0.1);
+}
+
+.submit-btn {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+}
+
+.main-navigation {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #e8dcc8;
+  flex-wrap: wrap;
+}
+
+.nav-tab {
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #6f5c47;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.nav-tab:hover {
+  color: #2e2a23;
+  background: rgba(212, 200, 185, 0.2);
+}
+
+.nav-tab.active {
+  color: #6fae58;
+  border-bottom-color: #6fae58;
+}
+
+.tab-content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tab-content > h2 {
+  margin-top: 0;
+}
+
+.hidden {
+  display: none;
 }
 
 .menu-item {
